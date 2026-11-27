@@ -1,0 +1,43 @@
+.source-page {
+  padding: 2rem;
+  color: #fff;
+}
+
+.source-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.source-header .actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.status-message {
+  padding: 1rem;
+  background: rgba(0, 255, 170, 0.1);
+  border-left: 4px solid #00ffaa;
+  margin-bottom: 2rem;
+  border-radius: 4px;
+}
+
+.info-panel {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.info-panel h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #00ffaa;
+}
+
+.info-panel p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #ccc;
+}

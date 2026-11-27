@@ -1,0 +1,109 @@
+.analysis-page {
+  padding: 2rem;
+  color: #fff;
+}
+
+.analysis-header {
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}
+
+.panel h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #00ffaa;
+}
+
+.metrics {
+  display: flex;
+  gap: 2rem;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1.5rem;
+  border-radius: 8px;
+  flex: 1;
+}
+
+.metric .value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #00ffaa;
+  text-shadow: 0 0 10px rgba(0, 255, 170, 0.5);
+}
+
+.metric .label {
+  margin-top: 0.5rem;
+  color: #aaa;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.impact-form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.impact-form .input {
+  flex: 1;
+}
+
+.impact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.impact-list li {
+  padding: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.impact-list li:last-child {
+  border-bottom: none;
+}
+
+.conflict-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.conflict-item {
+  padding: 1rem;
+  background: rgba(255, 68, 68, 0.1);
+  border-left: 4px solid #ff4444;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.conflict-item p {
+  margin: 0.5rem 0 0 0;
+  color: #ccc;
+}

@@ -1,0 +1,316 @@
+2026-08-09 16:20:40.034+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-09 16:20:40.059+0000 INFO  Starting...
+2026-08-09 16:20:41.072+0000 INFO  This instance is ServerId{4df3f36b} (4df3f36b-025d-4e3d-a166-d337f6e93220)
+2026-08-09 16:20:41.809+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-09 16:20:44.605+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-09 16:20:45.484+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-09 16:20:45.487+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-09 16:20:45.491+0000 INFO  id: D32607E73A528D373A84E4D912C90F88481B225D72A030C8EA425CC13D6D10E8
+2026-08-09 16:20:45.492+0000 INFO  name: system
+2026-08-09 16:20:45.492+0000 INFO  creationDate: 2026-08-09T16:20:42.499Z
+2026-08-09 16:20:45.493+0000 INFO  Started.
+2026-08-09 16:25:33.005+0000 WARN  [bolt-0] The client is unauthorized due to authentication failure.
+2026-08-09 16:25:33.233+0000 WARN  [bolt-1] The client is unauthorized due to authentication failure.
+2026-08-09 16:25:55.360+0000 WARN  [bolt-2] The client is unauthorized due to authentication failure.
+2026-08-09 16:25:55.403+0000 WARN  [bolt-3] The client has provided incorrect authentication details too many times in a row.
+2026-08-09 16:26:11.242+0000 WARN  [bolt-4] The client is unauthorized due to authentication failure.
+2026-08-09 16:26:11.263+0000 WARN  [bolt-5] The client has provided incorrect authentication details too many times in a row.
+2026-08-09 16:26:44.477+0000 WARN  [bolt-6] The client is unauthorized due to authentication failure.
+2026-08-09 16:26:44.505+0000 WARN  [bolt-7] The client has provided incorrect authentication details too many times in a row.
+2026-08-09 16:26:56.892+0000 WARN  [bolt-8] The client is unauthorized due to authentication failure.
+2026-08-09 16:26:56.923+0000 WARN  [bolt-9] The client has provided incorrect authentication details too many times in a row.
+2026-08-09 16:31:11.491+0000 WARN  [bolt-10] The client is unauthorized due to authentication failure.
+2026-08-09 16:31:11.519+0000 WARN  [bolt-11] The client has provided incorrect authentication details too many times in a row.
+g.neo4j.kernel.lifecycle.LifecycleException: Component 'org.neo4j.kernel.internal.locker.LockerLifecycleAdapter@38875e7d' was successfully initialized, but failed to start. Please see the attached cause exception "Lock file has been locked by another process: C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\data\databases\store_lock. Please ensure no other process is using this database, and that the directory is writable (required even for read-only access)".
+	at org.neo4j.kernel.lifecycle.LifeSupport$LifecycleInstance.start(LifeSupport.java:365) ~[neo4j-common-5.12.0.jar:5.12.0]
+	at org.neo4j.kernel.lifecycle.LifeSupport.start(LifeSupport.java:92) ~[neo4j-common-5.12.0.jar:5.12.0]
+	at org.neo4j.graphdb.facade.DatabaseManagementServiceFactory.startDatabaseServer(DatabaseManagementServiceFactory.java:263) ~[neo4j-5.12.0.jar:5.12.0]
+	... 5 more
+Caused by: org.neo4j.io.locker.FileLockException: Lock file has been locked by another process: C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\data\databases\store_lock. Please ensure no other process is using this database, and that the directory is writable (required even for read-only access)
+	at org.neo4j.io.locker.Locker.storeLockException(Locker.java:151) ~[neo4j-io-5.12.0.jar:5.12.0]
+	at org.neo4j.io.locker.Locker.checkLock(Locker.java:82) ~[neo4j-io-5.12.0.jar:5.12.0]
+	at org.neo4j.kernel.internal.locker.GlobalFileLocker.checkLock(GlobalFileLocker.java:55) ~[neo4j-kernel-5.12.0.jar:5.12.0]
+	at org.neo4j.kernel.internal.locker.GlobalLocker.checkLock(GlobalLocker.java:28) ~[neo4j-kernel-5.12.0.jar:5.12.0]
+	at org.neo4j.kernel.internal.locker.LockerLifecycleAdapter.start(LockerLifecycleAdapter.java:34) ~[neo4j-kernel-5.12.0.jar:5.12.0]
+	at org.neo4j.kernel.lifecycle.LifeSupport$LifecycleInstance.start(LifeSupport.java:348) ~[neo4j-common-5.12.0.jar:5.12.0]
+	at org.neo4j.kernel.lifecycle.LifeSupport.start(LifeSupport.java:92) ~[neo4j-common-5.12.0.jar:5.12.0]
+	at org.neo4j.graphdb.facade.DatabaseManagementServiceFactory.startDatabaseServer(DatabaseManagementServiceFactory.java:263) ~[neo4j-5.12.0.jar:5.12.0]
+	... 5 more
+2026-08-09 16:23:39.729+0000 INFO  Neo4j Server shutdown initiated by request
+2026-08-09 16:23:39.729+0000 INFO  Stopped.
+2026-08-09 16:34:02.437+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-09 16:34:02.449+0000 INFO  Starting...
+2026-08-09 16:34:03.396+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-09 16:34:04.406+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-09 16:34:07.105+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-09 16:34:07.952+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-09 16:34:07.954+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-09 16:34:07.957+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-09 16:34:07.958+0000 INFO  name: system
+2026-08-09 16:34:07.958+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-09 16:34:07.958+0000 INFO  Started.
+2026-08-09 17:05:16.539+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-09 17:05:16.567+0000 INFO  Starting...
+2026-08-09 17:05:17.487+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-09 17:05:18.298+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-09 17:05:19.828+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-09 17:05:20.568+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-09 17:05:20.568+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-09 17:05:20.568+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-09 17:05:20.568+0000 INFO  name: system
+2026-08-09 17:05:20.568+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-09 17:05:20.568+0000 INFO  Started.
+2026-08-11 03:22:17.036+0000 INFO  Neo4j Server shutdown initiated by request
+2026-08-11 03:22:17.036+0000 INFO  Stopping...
+2026-08-11 03:22:22.385+0000 INFO  Stopped.
+2026-08-11 03:38:50.351+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-11 03:38:50.365+0000 INFO  Starting...
+2026-08-11 03:38:51.424+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-11 03:38:52.429+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-11 03:38:54.593+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-11 03:38:55.394+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-11 03:38:55.404+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-11 03:38:55.407+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-11 03:38:55.407+0000 INFO  name: system
+2026-08-11 03:38:55.407+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-11 03:38:55.407+0000 INFO  Started.
+2026-08-11 04:20:31.816+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-11 04:20:31.840+0000 INFO  Starting...
+2026-08-11 04:20:32.781+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-11 04:20:33.707+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-11 04:20:36.297+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-11 04:20:36.995+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-11 04:20:36.995+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-11 04:20:37.003+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-11 04:20:37.003+0000 INFO  name: system
+2026-08-11 04:20:37.005+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-11 04:20:37.005+0000 INFO  Started.
+2026-08-11 18:33:26.607+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-11 18:33:26.626+0000 INFO  Starting...
+2026-08-11 18:33:27.655+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-11 18:33:28.696+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-11 18:33:30.872+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-11 18:33:31.706+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-11 18:33:31.710+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-11 18:33:31.712+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-11 18:33:31.713+0000 INFO  name: system
+2026-08-11 18:33:31.713+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-11 18:33:31.713+0000 INFO  Started.
+2026-08-11 20:13:38.411+0000 WARN  [bolt-10] Terminating connection due to network error
+org.neo4j.bolt.protocol.error.streaming.BoltStreamingWriteException: Failed to transmit operation result: Response write failure
+	at org.neo4j.bolt.protocol.common.fsm.response.NetworkResponseHandler.onSuccess(NetworkResponseHandler.java:184) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at org.neo4j.bolt.protocol.common.connector.connection.AtomicSchedulingConnection.lambda$interrupt$6(AtomicSchedulingConnection.java:466) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at org.neo4j.bolt.protocol.common.connector.connection.AtomicSchedulingConnection.executeJob(AtomicSchedulingConnection.java:340) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at org.neo4j.bolt.protocol.common.connector.connection.AtomicSchedulingConnection.doExecuteJobs(AtomicSchedulingConnection.java:314) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at org.neo4j.bolt.protocol.common.connector.connection.AtomicSchedulingConnection.executeJobs(AtomicSchedulingConnection.java:221) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.nio.channels.ClosedChannelException
+	at io.netty.handler.codec.http.websocketx.WebSocketProtocolHandler.write(WebSocketProtocolHandler.java:113) ~[netty-codec-http-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.http.websocketx.WebSocketServerProtocolHandler.write(WebSocketServerProtocolHandler.java:54) ~[netty-codec-http-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToMessageEncoder.write(MessageToMessageEncoder.java:113) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at org.neo4j.bolt.protocol.common.handler.StateSignalFilterHandler.write(StateSignalFilterHandler.java:41) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:120) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at org.neo4j.packstream.codec.transport.FrameSignalEncoder.write(FrameSignalEncoder.java:72) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:113) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:113) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at org.neo4j.bolt.runtime.throttle.ChannelReadThrottleHandler.write(ChannelReadThrottleHandler.java:75) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:879) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:851) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToMessageEncoder.writePromiseCombiner(MessageToMessageEncoder.java:140) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToMessageEncoder.write(MessageToMessageEncoder.java:120) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.timeout.IdleStateHandler.write(IdleStateHandler.java:302) ~[netty-handler-4.1.96.Final.jar:4.1.96.Final]
+	at org.neo4j.bolt.protocol.common.handler.KeepAliveHandler.write(KeepAliveHandler.java:117) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:879) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWriteAndFlush(AbstractChannelHandlerContext.java:940) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext$WriteTask.run(AbstractChannelHandlerContext.java:1247) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:174) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:167) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:566) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	... 1 more
+2026-08-11 20:13:38.410+0000 WARN  [bolt-11] Terminating connection due to network error
+org.neo4j.bolt.protocol.error.streaming.BoltStreamingWriteException: Failed to transmit operation result: Response write failure
+	at org.neo4j.bolt.protocol.common.fsm.response.NetworkResponseHandler.onSuccess(NetworkResponseHandler.java:184) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at org.neo4j.bolt.protocol.common.connector.connection.AtomicSchedulingConnection.lambda$interrupt$6(AtomicSchedulingConnection.java:466) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at org.neo4j.bolt.protocol.common.connector.connection.AtomicSchedulingConnection.executeJob(AtomicSchedulingConnection.java:340) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at org.neo4j.bolt.protocol.common.connector.connection.AtomicSchedulingConnection.doExecuteJobs(AtomicSchedulingConnection.java:314) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at org.neo4j.bolt.protocol.common.connector.connection.AtomicSchedulingConnection.executeJobs(AtomicSchedulingConnection.java:221) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.nio.channels.ClosedChannelException
+	at io.netty.handler.codec.http.websocketx.WebSocketProtocolHandler.write(WebSocketProtocolHandler.java:113) ~[netty-codec-http-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.http.websocketx.WebSocketServerProtocolHandler.write(WebSocketServerProtocolHandler.java:54) ~[netty-codec-http-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToMessageEncoder.write(MessageToMessageEncoder.java:113) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at org.neo4j.bolt.protocol.common.handler.StateSignalFilterHandler.write(StateSignalFilterHandler.java:41) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:120) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at org.neo4j.packstream.codec.transport.FrameSignalEncoder.write(FrameSignalEncoder.java:72) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:113) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:113) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at org.neo4j.bolt.runtime.throttle.ChannelReadThrottleHandler.write(ChannelReadThrottleHandler.java:75) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:879) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:851) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToMessageEncoder.writePromiseCombiner(MessageToMessageEncoder.java:140) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.codec.MessageToMessageEncoder.write(MessageToMessageEncoder.java:120) ~[netty-codec-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:881) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:863) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:968) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:856) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.handler.timeout.IdleStateHandler.write(IdleStateHandler.java:302) ~[netty-handler-4.1.96.Final.jar:4.1.96.Final]
+	at org.neo4j.bolt.protocol.common.handler.KeepAliveHandler.write(KeepAliveHandler.java:117) ~[neo4j-bolt-5.12.0.jar:5.12.0]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:879) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWriteAndFlush(AbstractChannelHandlerContext.java:940) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.AbstractChannelHandlerContext$WriteTask.run(AbstractChannelHandlerContext.java:1247) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:174) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:167) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:566) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.96.Final.jar:4.1.96.Final]
+	... 1 more
+2026-08-11 20:50:28.764+0000 INFO  Neo4j Server shutdown initiated by request
+2026-08-11 20:50:28.772+0000 INFO  Stopping...
+2026-08-11 20:50:35.621+0000 INFO  Stopped.
+2026-08-12 01:53:49.659+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-12 01:53:49.686+0000 INFO  Starting...
+2026-08-12 01:53:50.677+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-12 01:53:51.699+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-12 01:53:53.965+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-12 01:53:54.746+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-12 01:53:54.749+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-12 01:53:54.751+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-12 01:53:54.751+0000 INFO  name: system
+2026-08-12 01:53:54.751+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-12 01:53:54.751+0000 INFO  Started.
+2026-08-15 02:17:41.426+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-15 02:17:41.452+0000 INFO  Starting...
+2026-08-15 02:17:42.521+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-15 02:17:43.506+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-15 02:17:46.038+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-15 02:17:46.774+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-15 02:17:46.776+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-15 02:17:46.781+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-15 02:17:46.781+0000 INFO  name: system
+2026-08-15 02:17:46.782+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-15 02:17:46.782+0000 INFO  Started.
+2026-08-16 14:28:21.729+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-16 14:28:21.749+0000 INFO  Starting...
+2026-08-16 14:28:22.966+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-16 14:28:24.144+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-16 14:28:26.869+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-16 14:28:27.798+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-16 14:28:27.798+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-16 14:28:27.798+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-16 14:28:27.798+0000 INFO  name: system
+2026-08-16 14:28:27.798+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-16 14:28:27.798+0000 INFO  Started.
+2026-08-17 09:07:39.038+0000 WARN  Failed authentication attempt for 'neo4j' from 127.0.0.1
+2026-08-18 04:21:27.962+0000 WARN  [bolt-23] The client is unauthorized due to authentication failure.
+2026-08-18 04:21:28.295+0000 WARN  [bolt-24] The client is unauthorized due to authentication failure.
+2026-08-18 04:21:28.629+0000 WARN  [bolt-25] The client is unauthorized due to authentication failure.
+2026-08-18 04:21:32.628+0000 WARN  [bolt-26] The client has provided incorrect authentication details too many times in a row.
+2026-08-18 04:21:32.948+0000 WARN  [bolt-27] The client has provided incorrect authentication details too many times in a row.
+2026-08-18 04:21:33.301+0000 WARN  [bolt-28] The client has provided incorrect authentication details too many times in a row.
+2026-08-19 00:11:05.023+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-19 00:11:05.037+0000 INFO  Starting...
+2026-08-19 00:11:06.035+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-19 00:11:07.061+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-19 00:11:09.599+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-19 00:11:10.383+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-19 00:11:10.384+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-19 00:11:10.387+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-19 00:11:10.387+0000 INFO  name: system
+2026-08-19 00:11:10.388+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-19 00:11:10.388+0000 INFO  Started.
+2026-08-19 03:01:42.160+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-19 03:01:42.188+0000 INFO  Starting...
+2026-08-19 03:01:43.104+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-19 03:01:43.983+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-19 03:01:46.196+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-19 03:01:46.848+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-19 03:01:46.848+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-19 03:01:46.851+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-19 03:01:46.851+0000 INFO  name: system
+2026-08-19 03:01:46.853+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-19 03:01:46.853+0000 INFO  Started.
+2026-08-19 05:21:54.712+0000 INFO  Logging config in use: File 'C:\Users\user\OneDrive\Desktop\AI Agent\ai-knowledge-graph\neo4j\neo4j-community-5.12.0\conf\user-logs.xml'
+2026-08-19 05:21:54.723+0000 INFO  Starting...
+2026-08-19 05:21:55.974+0000 INFO  This instance is ServerId{22c554fd} (22c554fd-d8d1-4733-a898-ab5f44e6b655)
+2026-08-19 05:21:57.193+0000 INFO  ======== Neo4j 5.12.0 ========
+2026-08-19 05:22:00.616+0000 INFO  Bolt enabled on localhost:7687.
+2026-08-19 05:22:02.167+0000 INFO  HTTP enabled on localhost:7474.
+2026-08-19 05:22:02.167+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-19 05:22:02.175+0000 INFO  id: 9B5FEE1EAB8E0DD0483AC7E85AF89399C8DF11D6DFBD982E82A4129F0ECB382D
+2026-08-19 05:22:02.180+0000 INFO  name: system
+2026-08-19 05:22:02.181+0000 INFO  creationDate: 2026-08-09T16:34:05.146Z
+2026-08-19 05:22:02.183+0000 INFO  Started.
+2026-08-19 07:28:23.225+0000 INFO  Neo4j Server shutdown initiated by request
+2026-08-19 07:28:23.225+0000 INFO  Stopping...

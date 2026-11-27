@@ -1,0 +1,113 @@
+# AI Knowledge Graph — Application Configuration
+spring:
+  application:
+    name: ai-knowledge-graph
+
+  # Spring MVC Async Configuration
+  mvc:
+    async:
+      request-timeout: 7200000 # 2 hours in ms
+
+  # PostgreSQL Database Configuration
+  datasource:
+    url: jdbc:postgresql://localhost:5432/aikg
+    username: postgres
+    password: 1
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+  # Neo4j Configuration
+  neo4j:
+    uri: bolt://localhost:7687
+    authentication:
+      username: neo4j
+      password: aikg2024
+
+  # File Upload
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+      location: ./tmp
+
+  # Jackson
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+# Server Configuration
+server:
+  port: 8080
+  connection-timeout: 7200000
+
+# Application Configuration
+aikg:
+  # LLM Provider Configuration
+  llm:
+    provider: ollama  # ollama | openai | gemini | claude | custom
+    ollama:
+      base-url: http://localhost:11434
+      model-name: qwen2.5:7b
+      temperature: 0.1
+      timeout-seconds: 1500
+    openai:
+      api-key: ${OPENAI_API_KEY:}
+      model-name: gpt-4o-mini
+      temperature: 0.1
+      timeout-seconds: 120
+      max-tokens: 4096
+    gemini:
+      api-key: ${GEMINI_API_KEY:}
+      model-name: gemini-2.0-flash
+      temperature: 0.1
+      timeout-seconds: 120
+    claude:
+      api-key: ${ANTHROPIC_API_KEY:}
+      model-name: claude-sonnet-4-20250514
+      temperature: 0.1
+      timeout-seconds: 120
+      max-tokens: 4096
+    custom:
+      base-url: ${CUSTOM_LLM_BASE_URL:http://localhost:8000/v1}
+      api-key: ${CUSTOM_LLM_API_KEY:}
+      model-name: ${CUSTOM_LLM_MODEL:default}
+      temperature: 0.1
+      timeout-seconds: 120
+
+  # Extraction Configuration
+  extraction:
+    chunk-size: 2000
+    chunk-overlap: 200
+    max-retries: 3
+
+  # Upload Directory
+  upload:
+    directory: ./uploads
+
+  # RAG Configuration
+  rag:
+    top-k: 5
+    min-score: 0.7
+
+logging:
+  level:
+    com.aikg: DEBUG
+    org.springframework.data.neo4j: INFO
+    org.springframework.data.neo4j.cypher: ERROR
+
+# Jira Configuration
+jira:
+  host: ${JIRA_HOST:https://your-domain.atlassian.net}
+  token: ${JIRA_TOKEN:}
+
+# Git Configuration
+git:
+  repo-url: ${GIT_REPO_URL:https://github.com/example/repo.git}
+  repo-dir: ${GIT_REPO_DIR:./repo}
+  token: ${GIT_TOKEN:}
